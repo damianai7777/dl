@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Damian Leon - Super Compact Email Signature</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: Arial, sans-serif;">
+
+<!-- Copy everything between these lines for Gmail -->
+<table cellpadding="0" cellspacing="0" border="0" style="font-family: Arial, sans-serif; font-size: 14px; max-width: 400px; border: 2px solid #7c3aed;" bgcolor="#1a202c">
+    <tr>
+        <td bgcolor="#1a202c" style="padding: 15px;">
+            <!-- Header with Logo and Profile -->
+            <table cellpadding="0" cellspacing="0" border="0" style="width: 100%; margin-bottom: 8px;" bgcolor="#1a202c">
+                <tr>
+                    <td style="vertical-align: top; padding-right: 10px;">
+                        <img 
+                            src="brain-logo-ultra.jpg"
+                            alt="AI Brain Logo"
+                            style="width: 30px; height: 30px; cursor: pointer;"
+                        />
+                    </td>
+                    <td style="vertical-align: top; padding-right: 8px;">
+                        <img 
+                            src="https://aibusinesssystems.ai/assets/damian_head-2_1753791327978-QAzw_0tp.jpg"
+                            alt="Damian Leon"
+                            style="width: 40px; height: 40px; border-radius: 50%; border: 2px solid rgba(168, 85, 247, 0.6); object-fit: cover;"
+                        />
+                    </td>
+                    <td style="vertical-align: top;">
+                        <span style="display: block; font-weight: bold; font-size: 16px; color: #ffffff; margin-bottom: 2px;">
+                            Damian Leon
+                        </span>
+                        <span style="display: block; color: #c084fc; font-size: 10px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.05em; line-height: 1.2;">
+                            Founder AI Business Systems
+                        </span>
+                    </td>
+                </tr>
+            </table>
+
+            <!-- Give Me My Life Back Headline -->
+            <table cellpadding="0" cellspacing="0" border="0" style="width: 100%; margin: 8px 0; border-top: 1px solid rgba(126, 87, 194, 0.2); border-bottom: 1px solid rgba(126, 87, 194, 0.2);" bgcolor="#1a202c">
+                <tr>
+                    <td style="text-align: center; padding: 8px 0;">
+                        <a href="https://aibusinesssystems.ai" target="_blank" rel="noopener noreferrer" style="text-decoration: none; display: block;">
+                            <img 
+                                src="headline-text-image-ultra.jpg"
+                                alt="Give Me My Life Back AI"
+                                style="max-width: 100%; height: auto; display: block; margin: 0 auto; cursor: pointer;"
+                            />
+                        </a>
+                    </td>
+                </tr>
+            </table>
+
+            <!-- AI Avatar Consult Button -->
+            <table cellpadding="0" cellspacing="0" border="0" style="width: 100%; margin: 8px 0;" bgcolor="#1a202c">
+                <tr>
+                    <td style="text-align: center;">
+                        <div style="color: #ffffff; font-size: 11px; font-weight: bold; margin-bottom: 4px;">
+                            Start Real Time AI Consult With Damian's AI Avatar Now
+                        </div>
+                        <a href="https://aibusinesssystems.ai" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
+                            <img 
+                                src="talk-button-ultra.jpg"
+                                alt="Click to Talk Now!"
+                                style="max-width: 200px; height: auto; border-radius: 6px; cursor: pointer;"
+                            />
+                        </a>
+                    </td>
+                </tr>
+            </table>
+
+            <!-- Contact Information -->
+            <table cellpadding="0" cellspacing="0" border="0" style="width: 100%; margin: 8px 0;" bgcolor="#1a202c">
+                <tr>
+                    <td>
+                        <!-- Email -->
+                        <div style="font-size: 11px; color: #9ca3af; margin-bottom: 4px;">
+                            📧 <a href="mailto:damian@aibusinesssystems.ai" style="color: #a855f7; text-decoration: none;">damian@aibusinesssystems.ai</a>
+                        </div>
+                        
+                        <!-- Phone Numbers -->
+                        <div style="font-size: 11px; color: #9ca3af; margin-bottom: 2px;">
+                            📞 <a href="tel:+18883082085" style="color: #ffffff; text-decoration: none; font-weight: bold;">1 (888) 308-2085</a> (US Toll Free)
+                        </div>
+                        <div style="font-size: 11px; color: #9ca3af; margin-bottom: 2px;">
+                            📱 <a href="tel:+16506007790" style="color: #ffffff; text-decoration: none; font-weight: bold;">1 (650) 600-7790</a> (US Direct)
+                        </div>
+                        <div style="font-size: 11px; color: #9ca3af; margin-bottom: 6px;">
+                            📞 <a href="tel:+448085022775" style="color: #ffffff; text-decoration: none; font-weight: bold;">0808 502 2775</a> (UK Free Phone)
+                        </div>
+                        
+                        <!-- Website -->
+                        <div style="font-size: 11px; color: #9ca3af;">
+                            🌐 <a href="https://aibusinesssystems.ai" style="color: #a855f7; text-decoration: none; font-weight: bold;">www.aibusinesssystems.ai</a>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+
+            <!-- Logo and Website Link -->
+            <table cellpadding="0" cellspacing="0" border="0" style="width: 100%; margin-top: 8px; border-top: 1px solid rgba(126, 87, 194, 0.2); padding-top: 8px;" bgcolor="#1a202c">
+                <tr>
+                    <td style="text-align: center;">
+                        <a href="https://aibusinesssystems.ai" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; text-decoration: none; cursor: pointer;">
+                            <img 
+                                src="brain-logo-ultra.jpg"
+                                alt="AI Brain Logo"
+                                style="width: 16px; height: 16px; margin-right: 4px; cursor: pointer;"
+                            />
+                            <img 
+                                src="https://aibusinesssystems.ai/ai-business-systems-text.jpg"
+                                alt="AI Business Systems"
+                                style="height: 15px; cursor: pointer;"
+                            />
+                        </a>
+                    </td>
+                </tr>
+    </td>
+</tr>
+</table>
+<!-- End copy for Gmail -->
+
+</body>
+</html>
